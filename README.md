@@ -74,16 +74,22 @@ Thêm thư viện `expo-sqlite` trong mục Dependencies của Snack. Chọn phi
 
 ## 7. Hình ảnh minh chứng trên ios:
 
-| Ảnh | Nội dung |
+| thứ tự | Ảnh |
 |---|---|
 | 01-giao-dien.png | <img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/bca0d122-22eb-48c8-9bf5-53d3ecb8850f" />
  |
-| 02-them-cong-viec.png | Thêm công việc thành công |
-| 03-sua-cong-viec.png | Cập nhật công việc |
-| 04-xoa-cong-viec.png | Xóa công việc |
-| 05-tim-kiem.png | Kết quả tìm kiếm |
-| 06-du-lieu-trung.png | Thông báo công việc trùng tên |
-| 07-du-lieu-sau-khi-mo-lai.png | Dữ liệu vẫn còn sau khi mở lại ứng dụng |
+| 02-them-cong-viec.png |<img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/060e3087-f0d1-4857-b37f-e9148b6697a3" />
+ |
+| 03-sua-cong-viec.png |<img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/560088e8-562f-4c63-bc8b-4195d12a9fb5" />
+|
+| 04-xoa-cong-viec.png |<img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/ffba3645-49b5-4bad-a4b6-411b6c6b4130" />
+ |
+| 05-tim-kiem.png | <img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/877eb459-5226-465b-9412-1334066e3adc" />
+ |
+| 06-du-lieu-trung.png | <img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/16191cb6-1b68-4d98-a4f7-ab1efdcf33bc" />
+ |
+| 07-du-lieu-sau-khi-mo-lai.png | <img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/04ab7e60-1edb-4d28-8424-9b0cfc020f83" />
+ |
 
 ## 8. Liên kết GitHub
 
