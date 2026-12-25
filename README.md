@@ -76,7 +76,8 @@ Thêm thư viện `expo-sqlite` trong mục Dependencies của Snack. Chọn phi
 
 | Ảnh | Nội dung |
 |---|---|
-| 01-giao-dien.png | Giao diện chính |
+| 01-giao-dien.png | <img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/bca0d122-22eb-48c8-9bf5-53d3ecb8850f" />
+ |
 | 02-them-cong-viec.png | Thêm công việc thành công |
 | 03-sua-cong-viec.png | Cập nhật công việc |
 | 04-xoa-cong-viec.png | Xóa công việc |
@@ -86,7 +87,7 @@ Thêm thư viện `expo-sqlite` trong mục Dependencies của Snack. Chọn phi
 
 ## 8. Liên kết GitHub
 
-GitHub Repository: [Dán liên kết GitHub của bạn tại đây]
+GitHub Repository: https://github.com/vothanhphuc2809-dot/TH03-TaskManager-SQLite
 
 Expo Snack: https://snack.expo.dev/@thanhphuc79/th03-taskmanager-sqlite
 
